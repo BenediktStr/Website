@@ -10,11 +10,17 @@
     position: static;
     display: flex;
     justify-content: space-between;
-    align-items: center;
+    align-items: flex-start;
     margin-bottom: 1.5rem;
     width: 100%;
     box-sizing: border-box;
     padding: 0;
+}
+
+.blog-list .header .title-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
 }
 
 .blog-list .header h1 {
@@ -22,6 +28,14 @@
     font-size: 1.5rem;
     font-weight: 400;
     flex-shrink: 0;
+}
+
+.blog-list .header .section-subtitle {
+    margin: 0;
+    max-width: 32rem;
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 0.95rem;
+    line-height: 1.5;
 }
 
 .blog-list .header .post-count {
@@ -44,6 +58,9 @@
         width: min(600px, 100vw - 2rem);
         padding: 1.5rem 1rem;
     }
+    .blog-list .header {
+        gap: 1rem;
+    }
     .blog-list .header h1 {
         font-size: 1.3rem;
     }
@@ -53,5 +70,8 @@
     .blog-list {
         width: 100vw;
         padding: 1rem 0.75rem;
+    }
+    .blog-list .header {
+        flex-direction: column;
     }
 }

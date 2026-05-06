@@ -7,7 +7,7 @@ import "./PostPage.css";
 
 export default function PostPage() {
   const { id } = useParams();
-  const { posts, loading, getPostWithContent } = usePosts();
+  const { posts, loading, getPostWithContent } = usePosts("all");
   const [postDetail, setPostDetail] = useState(null);
   const [loadingDetail, setLoadingDetail] = useState(true);
 

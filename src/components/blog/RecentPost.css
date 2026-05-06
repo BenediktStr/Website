@@ -10,11 +10,17 @@
     position: static;
     display: flex;
     justify-content: space-between;
-    align-items: center;
+    align-items: flex-start;
     margin-bottom: 1.5rem;
     width: 100%;
     box-sizing: border-box;
     padding: 0;
+}
+
+.recent-posts .header .title-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
 }
 
 .recent-posts .header h2 {
@@ -22,6 +28,14 @@
     font-size: 1.5rem;
     font-weight: 400;
     flex-shrink: 0;
+}
+
+.recent-posts .header .section-subtitle {
+    margin: 0;
+    max-width: 32rem;
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 0.95rem;
+    line-height: 1.5;
 }
 
 .recent-posts .button,
@@ -63,6 +77,9 @@
         width: min(600px, 100vw - 2rem);
         padding: 1.5rem 1rem;
     }
+    .recent-posts .header {
+        gap: 1rem;
+    }
 }
 
 @media (max-width: 480px) {
@@ -70,7 +87,14 @@
         width: 100vw;
         padding: 1rem 0.75rem;
     }
+    .recent-posts .header {
+        flex-direction: column;
+    }
     .recent-posts .header h2 {
         font-size: 1.3rem;
+    }
+    .recent-posts .button,
+    .recent-posts .button:visited {
+        margin-left: 0;
     }
 }

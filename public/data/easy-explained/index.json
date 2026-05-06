@@ -1,0 +1,11 @@
+{
+  "posts": [
+    {
+      "id": "easy-explained-1",
+      "slug": "build-and-runtime",
+      "title": "Understand a System",
+      "date": "2026-05-06",
+      "subtitle": "Buildtime vs. Runtime and everything between"
+    }
+  ]
+}
